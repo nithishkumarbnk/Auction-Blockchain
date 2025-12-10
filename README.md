@@ -1,4 +1,4 @@
-# English Auction DApp — README
+#Auction DApp — README
 
 A minimal, demo-ready English Auction DApp that includes:
 
