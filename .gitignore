@@ -1,0 +1,8 @@
+node_modules
+artifacts
+.env
+frontend/.env*
+/.env.production
+.DS_Store
+.env.local
+.ignore
